@@ -1,2 +1,2 @@
-#Purpose
-this is a directory for prjects I made
+# Purpose
+This is a repository for projects I've made
